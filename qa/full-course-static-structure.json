@@ -1,0 +1,434 @@
+[
+  {
+    "page": "chapters/01-genre.html",
+    "words_including_solutions": 4755,
+    "exercise_containers": 0,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "cc8d10a0448b7ea4cd9cc91e2faaf949d2acdf000eb9505657fafc23e7108ce8",
+    "markdown_sha256": "99e5868d34657a3bf9ff682f71d6bf0f1f0c09e9f12329747d1a82204f82f394",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/01-genre.html: 10 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/01-genre.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/01-genre.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/02-epic-novel.html",
+    "words_including_solutions": 4444,
+    "exercise_containers": 0,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "b8a8e976b98fb50e16888c53fb69026b77fd149fd9520cf2ef1de5ff2fdfcc91",
+    "markdown_sha256": "b5f73e2762a78df5d369923dd481f5d1a94bb22e885da861ae5e4be8fba21b64",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/02-epic-novel.html: 10 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/02-epic-novel.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/02-epic-novel.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/03-novel-commentary.html",
+    "words_including_solutions": 5573,
+    "exercise_containers": 0,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "138d94b79f21f74129dadcde3565bfc474d5b0fbf5a01e88ff07a6b2ceea3456",
+    "markdown_sha256": "efa24470c04db7e3620aab4daeeb6363690666839c3fef384792a14533c45c7a",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/03-novel-commentary.html: 15 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/03-novel-commentary.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/03-novel-commentary.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/04-novel-existence.html",
+    "words_including_solutions": 5514,
+    "exercise_containers": 0,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "aebf8691a22bca57b378b2d28929b84cf031c997c42d53c76863288e2bab63b2",
+    "markdown_sha256": "1033d606994e6378abef3df1dcdea92ee7e9ec884fe9caee54958cebf8d9b7d5",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/04-novel-existence.html: 14 internal link(s), 0 broken; 6 unlinked section ref(s)\n  unlinked \u00a7 refs (run autolink_sections.py): ['\u00a7\u00a74, 9\u201310', '\u00a710', '\u00a716', '\u00a7\u00a712\u201316', '\u00a7\u00a748\u201350', '\u00a7\u00a774\u201377']\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/04-novel-existence.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/04-novel-existence.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/05-novel-features.html",
+    "words_including_solutions": 6007,
+    "exercise_containers": 0,
+    "worked_solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "afe7882a26c94ce181f9da086444e1c3c03e0ecf1c3a7d5b335d8edaff94e1b8",
+    "markdown_sha256": "ae79cccd6b363189b982ef7fedca0a47f77060c64c78664ea5270d876f3d80a7",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/05-novel-features.html: 16 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/05-novel-features.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/05-novel-features.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/06-tragedy-absurdity.html",
+    "words_including_solutions": 5643,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "a53b9fcca4a3b329eeb7288e49de8d36380e38a3b15fdc5273d8d7fcbd61965b",
+    "markdown_sha256": "d296df83960ac55ee275b2e132d802e3435419ae19e3f98b2373540e6f7e23f0",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/06-tragedy-absurdity.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/06-tragedy-absurdity.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/06-tragedy-absurdity.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/07-modern-novel.html",
+    "words_including_solutions": 6928,
+    "exercise_containers": 8,
+    "worked_solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "37a48e845cdc6b79afca5b21c0dc12b9dc032d871722c7b5bc521cb53ad34676",
+    "markdown_sha256": "11fb0cb2e07693418b0d598becf3adb08e4ff7fe846f217570ce5cd55d4f966d",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/07-modern-novel.html: 16 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/07-modern-novel.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/07-modern-novel.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/08-modern-short-story.html",
+    "words_including_solutions": 4614,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "8c6b7b1f7e85836dd792d907438dd0c63c648b4453159a24794f64ffeb9e8889",
+    "markdown_sha256": "77778da6f83401cfc2e5ad8fe196dcb3f2521e82e5a5aa6c0252c6b61c97670f",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/08-modern-short-story.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/08-modern-short-story.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/08-modern-short-story.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/09-postmodern-short-story.html",
+    "words_including_solutions": 4366,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "8f992a6b2e693d67398ddc72f254b567a3daf2e06c0a1a88297752dd0821fd35",
+    "markdown_sha256": "4beba69f6c4259ea88027e34760c211cba3389c8e9b877413b6929d99aaaf109",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/09-postmodern-short-story.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/09-postmodern-short-story.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/09-postmodern-short-story.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/10-story-novel.html",
+    "words_including_solutions": 3889,
+    "exercise_containers": 6,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "05dfedd9926d8dbc3e0ef0d945a7235a17e17ef2a1dcd40ca7e63d8ad1b9f285",
+    "markdown_sha256": "e2b6cbd16da0dc4951931114dbbc76aa775b6c658315be9430607c529b5a17ad",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/10-story-novel.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/10-story-novel.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/10-story-novel.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/11-framing-stories.html",
+    "words_including_solutions": 4486,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "255a2beb4386550c913ff4786c2ccb4f429b3cb154dcc84cf18806ade496c400",
+    "markdown_sha256": "928b2c34d4d8d76f26570d24a525cc6ef9bbb7d7fb95a8e8298218a185245e64",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/11-framing-stories.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/11-framing-stories.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/11-framing-stories.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/12-story-novel-comparison.html",
+    "words_including_solutions": 4553,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "0fe8eb16cd7784f50b9b6a54fb8729a71c3079389b0f4664b60ca8f282b54a4a",
+    "markdown_sha256": "aa8cd7315f6908d5f82166ba6a8b89068546304e5b6dc7916e17e1410b7614cc",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/12-story-novel-comparison.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/12-story-novel-comparison.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/12-story-novel-comparison.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/13-science-fiction.html",
+    "words_including_solutions": 3680,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "0410b93b7a11e66c109dbd861c835c5d756e286f66262b9d7acb08b3c39b18b8",
+    "markdown_sha256": "509cef26f1717fb0252c0aba4938752116ba8809282270270810bc1fd9b795cb",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/13-science-fiction.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/13-science-fiction.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/13-science-fiction.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/14-cyborgs.html",
+    "words_including_solutions": 3383,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "ecc6d3a3dae0a395cfa237565da4a31e898307c11858f4f9865a0647efe5c8ec",
+    "markdown_sha256": "c66bf605434242c5ff03bf53e0d879d0c9bb61e273067ae5dfd06d520433f322",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/14-cyborgs.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/14-cyborgs.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/14-cyborgs.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/15-science-fiction-ethics.html",
+    "words_including_solutions": 4500,
+    "exercise_containers": 8,
+    "worked_solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "8fa0a958f53f2640c77eb3b224fd5e98764007c274064e63720ae96f50d760b1",
+    "markdown_sha256": "d82f57202f52f1b6a1aa580b1e40bfa68aaf0ca4fe8912753f851c2019e4f0a0",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/15-science-fiction-ethics.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/15-science-fiction-ethics.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/15-science-fiction-ethics.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/16-magical-realism.html",
+    "words_including_solutions": 3030,
+    "exercise_containers": 6,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "8acb9d0ce594a11128ed2fcdddf29425afe5db5e3c5fb40bc7267f97fb1f1a69",
+    "markdown_sha256": "527539aa303f6088d25e07896a39f56060dbb80cc800ed6b626204ca36b0760a",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/16-magical-realism.html: 11 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/16-magical-realism.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/16-magical-realism.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/17-magical-histories.html",
+    "words_including_solutions": 4613,
+    "exercise_containers": 8,
+    "worked_solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "bd533b442e202fdbd44c20281233dd96884ca3a31a91843fd31eae77509021e6",
+    "markdown_sha256": "4e483b12e523552c0523b3deab3ea2ed7aef80e855cf70a08ca12082e11dbafd",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/17-magical-histories.html: 15 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/17-magical-histories.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/17-magical-histories.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/18-future-fiction.html",
+    "words_including_solutions": 3709,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "61ae3907cef03ba06c9ff6292489f530addb38fffe32f7664dfbf8397b02f721",
+    "markdown_sha256": "62e9e0a52e93d2671549178ec2052f7b5b04ccee31b173a4cd26f025f32ba0d0",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/18-future-fiction.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/18-future-fiction.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/18-future-fiction.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  }
+]

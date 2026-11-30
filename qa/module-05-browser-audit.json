@@ -1,0 +1,53 @@
+{
+  "scope": "Mechanical offline reader checks; no semantic guarantee",
+  "records": [
+    {
+      "words": 5953,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/05-novel-features.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 5953,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/05-novel-features.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 361,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 361,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    }
+  ]
+}

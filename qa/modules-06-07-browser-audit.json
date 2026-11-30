@@ -1,0 +1,77 @@
+{
+  "scope": "Mechanical offline reader checks; no semantic guarantee",
+  "records": [
+    {
+      "words": 5081,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/06-tragedy-absurdity.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 5081,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/06-tragedy-absurdity.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 6343,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/07-modern-novel.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 6343,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/07-modern-novel.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 363,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 363,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    }
+  ]
+}

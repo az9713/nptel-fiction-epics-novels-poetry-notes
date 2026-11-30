@@ -1,0 +1,122 @@
+[
+  {
+    "page": "chapters\\08-modern-short-story.html",
+    "words_including_solutions": 4620,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "5a7e1a8b1732cd1cd719069b119574050ebf6a978b5d1ff6baa55992b0580747",
+    "markdown_sha256": "fe3f17b5d0ce061e0f1100397fc0bab5df33c6e62770035c881d984bf33b859e",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\08-modern-short-story.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\08-modern-short-story.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\08-modern-short-story.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\09-postmodern-short-story.html",
+    "words_including_solutions": 4361,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "650e3098fa62ba9486b5db776d830154ae5e4c83687c890b97eb9b8be804d608",
+    "markdown_sha256": "06f5d74f252d2ad49f4301413c529653a5da0fc2c1ee8d82c1deef07ac96931c",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\09-postmodern-short-story.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\09-postmodern-short-story.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\09-postmodern-short-story.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\10-story-novel.html",
+    "words_including_solutions": 3887,
+    "exercises": 6,
+    "solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "48533e316b31e9314e0255eb31873f31f683221171c749062cf9c71929ca9d7d",
+    "markdown_sha256": "877b9ba26327e2f6526d8adf4254b299c1070ea59313ffbdb5f21e010718ec6a",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\10-story-novel.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\10-story-novel.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\10-story-novel.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\11-framing-stories.html",
+    "words_including_solutions": 4461,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "f82e9b0b43c41d46c89ded4730c653bbc862beff4197409f82578418e8281143",
+    "markdown_sha256": "18a42b2f00d0fdf2769e59824a6fb9a57b8b8db47f71195d1666a911791d714c",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\11-framing-stories.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\11-framing-stories.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\11-framing-stories.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\12-story-novel-comparison.html",
+    "words_including_solutions": 4543,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "83d70c499e9e16a22b07372c9dc9074e3ede2b3459a31eb2a514a708f9e491c2",
+    "markdown_sha256": "8438d5cdebaa79ac3b73597bc2f1248f982f80feef0b3582b46c0dd7248992a1",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\12-story-novel-comparison.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\12-story-novel-comparison.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\12-story-novel-comparison.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  }
+]

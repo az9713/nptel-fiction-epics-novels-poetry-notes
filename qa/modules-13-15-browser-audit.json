@@ -1,0 +1,101 @@
+{
+  "scope": "Mechanical offline reader checks; no semantic guarantee",
+  "records": [
+    {
+      "words": 3263,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/13-science-fiction.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3263,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/13-science-fiction.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 2963,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/14-cyborgs.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 2963,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/14-cyborgs.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3959,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/15-science-fiction-ethics.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3959,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 8,
+      "page": "chapters/15-science-fiction-ethics.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 429,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 429,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    }
+  ]
+}

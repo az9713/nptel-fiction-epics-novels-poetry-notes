@@ -1,0 +1,370 @@
+{
+  "scope": "Separate AI editorial pass; not human specialist certification.",
+  "date": "2026-11-30",
+  "report": "qa/review-editorial-2026-11-30.md",
+  "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+  "files": [
+    {
+      "path": "chapters/01-genre.html",
+      "sha256": "cc8d10a0448b7ea4cd9cc91e2faaf949d2acdf000eb9505657fafc23e7108ce8",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "51b0f93c0e2440dcdd9ef04df71b8681e08979261b541b7039fffe3875ddd8df",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/01-genre.md",
+      "sha256": "99e5868d34657a3bf9ff682f71d6bf0f1f0c09e9f12329747d1a82204f82f394",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "ccac5ef328385d6bb45d22b583b6e909bf82dbbe920884b6c5f832d74c227328",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/02-epic-novel.html",
+      "sha256": "b8a8e976b98fb50e16888c53fb69026b77fd149fd9520cf2ef1de5ff2fdfcc91",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "5660f8da80509c5fa9928dec13a323c8e9b5652a0b1e462bd0e76fcdfd261ff8",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/02-epic-novel.md",
+      "sha256": "b5f73e2762a78df5d369923dd481f5d1a94bb22e885da861ae5e4be8fba21b64",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "da2b177782c6e9a150cb70231edbaf801e3b4d20b0ff47230fe48b463de0e982",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/03-novel-commentary.html",
+      "sha256": "138d94b79f21f74129dadcde3565bfc474d5b0fbf5a01e88ff07a6b2ceea3456",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "1220a3696ea0227c77501e4a0291e744d56839bf3d4d99360e5b80f13e13e885",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/03-novel-commentary.md",
+      "sha256": "efa24470c04db7e3620aab4daeeb6363690666839c3fef384792a14533c45c7a",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "f79f3b920f0473ff8477011bdf8486d18a7910ca0f5145c40817e394ce193bf3",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/04-novel-existence.html",
+      "sha256": "aebf8691a22bca57b378b2d28929b84cf031c997c42d53c76863288e2bab63b2",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "f75a05883d02bd11b5ad24d10b37c58c74a4c611f255f6c7478b9e03a9ab6add",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/04-novel-existence.md",
+      "sha256": "1033d606994e6378abef3df1dcdea92ee7e9ec884fe9caee54958cebf8d9b7d5",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "39f9774093e1bf926ed42870e3ac6c139bfe1dcc241c4ee7b6d4b612f1bc525b",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/05-novel-features.html",
+      "sha256": "afe7882a26c94ce181f9da086444e1c3c03e0ecf1c3a7d5b335d8edaff94e1b8",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "943a09dc35b7c2bdd071e22f153c5b7cbb4d721234753debc39f3e192d88a5f2",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/05-novel-features.md",
+      "sha256": "ae79cccd6b363189b982ef7fedca0a47f77060c64c78664ea5270d876f3d80a7",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "f4c67cb48451d6593b9549506b40f837560b53b601b2b4227ff733c97cce218b",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/06-tragedy-absurdity.html",
+      "sha256": "a53b9fcca4a3b329eeb7288e49de8d36380e38a3b15fdc5273d8d7fcbd61965b",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "5bb9185d561ac87ca961c82203e5b24af5d79ae8706c5371eb79ba9f7c11b033",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; see QA.md"
+    },
+    {
+      "path": "chapters/06-tragedy-absurdity.md",
+      "sha256": "d296df83960ac55ee275b2e132d802e3435419ae19e3f98b2373540e6f7e23f0",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "846ad342bd9c4eabe162f39e1165d7c9c9f8b1b44816ba1a273e7d70a3e197d8",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; see QA.md"
+    },
+    {
+      "path": "chapters/07-modern-novel.html",
+      "sha256": "37a48e845cdc6b79afca5b21c0dc12b9dc032d871722c7b5bc521cb53ad34676",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "a1e4a2f94b9c6e0231ecbfca2b921f7bed59c65e6b85b6e05de620fcd6d40393",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/07-modern-novel.md",
+      "sha256": "11fb0cb2e07693418b0d598becf3adb08e4ff7fe846f217570ce5cd55d4f966d",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "0b309ffaa5c472802cac7bd5cb30ab0ed6fab4426d8c412c0188e4762957ddba",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/08-modern-short-story.html",
+      "sha256": "8c6b7b1f7e85836dd792d907438dd0c63c648b4453159a24794f64ffeb9e8889",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "166001f6697e8961d038b4008e9eef8a52e76c9d008d6291a5a2417d2fbfbc33",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/08-modern-short-story.md",
+      "sha256": "77778da6f83401cfc2e5ad8fe196dcb3f2521e82e5a5aa6c0252c6b61c97670f",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "fe3f17b5d0ce061e0f1100397fc0bab5df33c6e62770035c881d984bf33b859e",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/09-postmodern-short-story.html",
+      "sha256": "8f992a6b2e693d67398ddc72f254b567a3daf2e06c0a1a88297752dd0821fd35",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "55d77b672445f30d42c57b88f9e7f95860ae2cb2af5b753521597ed5bbb9f11a",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/09-postmodern-short-story.md",
+      "sha256": "4beba69f6c4259ea88027e34760c211cba3389c8e9b877413b6929d99aaaf109",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "06f5d74f252d2ad49f4301413c529653a5da0fc2c1ee8d82c1deef07ac96931c",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/10-story-novel.html",
+      "sha256": "05dfedd9926d8dbc3e0ef0d945a7235a17e17ef2a1dcd40ca7e63d8ad1b9f285",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "9d72dc004bb7d248a454dfb47cffa73fd297fdebf94055c6d7b19f4e006abf73",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/10-story-novel.md",
+      "sha256": "e2b6cbd16da0dc4951931114dbbc76aa775b6c658315be9430607c529b5a17ad",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "877b9ba26327e2f6526d8adf4254b299c1070ea59313ffbdb5f21e010718ec6a",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/11-framing-stories.html",
+      "sha256": "255a2beb4386550c913ff4786c2ccb4f429b3cb154dcc84cf18806ade496c400",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "96da0139f1f6668ecc559aca235d75d563c978a96683e9d33d83367af66168e0",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/11-framing-stories.md",
+      "sha256": "928b2c34d4d8d76f26570d24a525cc6ef9bbb7d7fb95a8e8298218a185245e64",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "18a42b2f00d0fdf2769e59824a6fb9a57b8b8db47f71195d1666a911791d714c",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/12-story-novel-comparison.html",
+      "sha256": "0fe8eb16cd7784f50b9b6a54fb8729a71c3079389b0f4664b60ca8f282b54a4a",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "89cba4f3cf7143fd4534930ab61c5ce54a19496f25d35bec97551adcece9728b",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/12-story-novel-comparison.md",
+      "sha256": "aa8cd7315f6908d5f82166ba6a8b89068546304e5b6dc7916e17e1410b7614cc",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "2b4af4baae7875783730dd2413a164781217d9336e7da3a4d42f5ba73fc5f22c",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/13-science-fiction.html",
+      "sha256": "0410b93b7a11e66c109dbd861c835c5d756e286f66262b9d7acb08b3c39b18b8",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "c65e369644f4d064163033b062562012e16048725acda09a92437554d5e1f5f2",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/13-science-fiction.md",
+      "sha256": "509cef26f1717fb0252c0aba4938752116ba8809282270270810bc1fd9b795cb",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "fcd6293d5455442c713ec2bd981bb1424efe410c0eedc4fad129105f898281fe",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/14-cyborgs.html",
+      "sha256": "ecc6d3a3dae0a395cfa237565da4a31e898307c11858f4f9865a0647efe5c8ec",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "5a8cac70cc9f9e16e2703a2ee1d5c5907a080ff950ea261883a5d773143979c9",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/14-cyborgs.md",
+      "sha256": "c66bf605434242c5ff03bf53e0d879d0c9bb61e273067ae5dfd06d520433f322",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "65c6fcb16ad3d17aa8cdb59ffad0bbe3d279ae5ef24351539d408183849b42b6",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/15-science-fiction-ethics.html",
+      "sha256": "8fa0a958f53f2640c77eb3b224fd5e98764007c274064e63720ae96f50d760b1",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "ad73fcd46dcbd366aa8ad592b0e7f37ad3723ee8ecf055a7971c73e266cae283",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/15-science-fiction-ethics.md",
+      "sha256": "d82f57202f52f1b6a1aa580b1e40bfa68aaf0ca4fe8912753f851c2019e4f0a0",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "95231c3ab040e732c3c806272d32a3c3807d38b0a05abe3a39e6701749fb38fb",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; see QA.md"
+    },
+    {
+      "path": "chapters/16-magical-realism.html",
+      "sha256": "8acb9d0ce594a11128ed2fcdddf29425afe5db5e3c5fb40bc7267f97fb1f1a69",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "b761b9ae2301939e814fb5fc6c2d803522697f1b44b97235dab6a850d6d9d3ba",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/16-magical-realism.md",
+      "sha256": "527539aa303f6088d25e07896a39f56060dbb80cc800ed6b626204ca36b0760a",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "acf31b73950ac93ca550fde7ed44146d151a9c3d097c1fa91c181317a1747e7d",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); stale 'assistant self-review' sentence in the sources section now names the author's self-review and this separate AI editorial review; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/17-magical-histories.html",
+      "sha256": "bd533b442e202fdbd44c20281233dd96884ca3a31a91843fd31eae77509021e6",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "bd214d9c465d4061f4e80130473a2e2dc63677b50f68d8f1397cfe71310c672b",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/17-magical-histories.md",
+      "sha256": "4e483b12e523552c0523b3deab3ea2ed7aef80e855cf70a08ca12082e11dbafd",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "409da50a16eb0111636ba45345cc38c3b35dc428b8e1797e1c56a6ad2b836eaf",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/18-future-fiction.html",
+      "sha256": "61ae3907cef03ba06c9ff6292489f530addb38fffe32f7664dfbf8397b02f721",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "f6bafe2592ae1f5182d81ac507d8d2d7bcc34c9626e2d4ee865a62d9267a45da",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); nav link to the unpublished six-course catalog (../../index.html) removed; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    },
+    {
+      "path": "chapters/18-future-fiction.md",
+      "sha256": "62e9e0a52e93d2671549178ec2052f7b5b04ccee31b173a4cd26f025f32ba0d0",
+      "reviewer": "separate AI editor (fiction-editor)",
+      "report": "qa/review-editorial-2026-11-30.md",
+      "report_sha256": "839e74cc3b70b9f47cd749854c3467848cddc1e602a4a57afebc3b9366e7b53b",
+      "reviewed_sha256": "6150a9a93c0a4f14fe3f6bdf5e6efca5c8b26713ab665ccefb0cce041302a4e3",
+      "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+      "post_review_change": "2026-11-30 publication packaging: CRLF line endings converted to LF (.gitattributes eol=lf); text otherwise byte-identical; second packaging pass: links to full-text copies not hosted by the rights holder or a recognized open archive removed or retargeted (only <a> href and link text changed); see QA.md"
+    }
+  ],
+  "reviewed_report_sha256": "ea90c1aa6d0bc72ee45703c0bd8432dc87116c5c65d94915ac5c943e9b4d234b",
+  "post_review_change": "2026-11-30 publication packaging, logged in QA.md: report CRLF line endings converted to LF (.gitattributes eol=lf); module files rebound below. No reviewed claim changed."
+}

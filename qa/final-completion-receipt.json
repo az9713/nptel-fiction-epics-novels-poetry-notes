@@ -1,0 +1,16 @@
+{
+  "course_complete": true,
+  "lectures": 61,
+  "modules": 18,
+  "words_including_solutions": 82951,
+  "worked_solutions": 123,
+  "current_hashes_match": true,
+  "raw_caption_hashes_checked": 61,
+  "timestamp_bounds_checked": 254,
+  "review_type": "assistant_self_review",
+  "full_audiovisual_review": false,
+  "independent_specialist_review": false,
+  "videos_downloaded": 0,
+  "remaining_course_work": [],
+  "errors": []
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "Mechanical offline reader checks; no semantic guarantee",
+  "records": [
+    {
+      "words": 4170,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/08-modern-short-story.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 4170,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/08-modern-short-story.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3883,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/09-postmodern-short-story.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3883,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/09-postmodern-short-story.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3511,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 6,
+      "page": "chapters/10-story-novel.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3511,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 6,
+      "page": "chapters/10-story-novel.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 4001,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/11-framing-stories.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 4001,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/11-framing-stories.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 409,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 409,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 0,
+      "page": "index.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    }
+  ]
+}

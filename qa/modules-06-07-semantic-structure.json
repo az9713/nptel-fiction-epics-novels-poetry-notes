@@ -1,0 +1,56 @@
+[
+  {
+    "chapter": "06-tragedy-absurdity",
+    "html_words": 5659,
+    "markdown_words": 5553,
+    "exercises": 7,
+    "solutions": 7,
+    "section_ids": [
+      "fair",
+      "context",
+      "reading",
+      "voice",
+      "charles",
+      "letter",
+      "repeat",
+      "objects",
+      "economy",
+      "comedy",
+      "anna",
+      "ending",
+      "exercises",
+      "sources"
+    ],
+    "issues": [],
+    "html_sha256": "66ec0688197b0d2e92c612455b95b311fad9b213b61b532467d521a787db2840",
+    "markdown_sha256": "846ad342bd9c4eabe162f39e1165d7c9c9f8b1b44816ba1a273e7d70a3e197d8"
+  },
+  {
+    "chapter": "07-modern-novel",
+    "html_words": 6937,
+    "markdown_words": 6803,
+    "exercises": 8,
+    "solutions": 8,
+    "section_ids": [
+      "appointment",
+      "modernism",
+      "reason",
+      "thought",
+      "dalloway",
+      "lighthouse",
+      "ulysses",
+      "selves",
+      "trap",
+      "composition",
+      "kitsch",
+      "portrait",
+      "epiphany",
+      "exile",
+      "exercises",
+      "sources"
+    ],
+    "issues": [],
+    "html_sha256": "b4b1c26cfca045ac9c5ab20093a1b608149d0a9dab8492f217d0b795266b2feb",
+    "markdown_sha256": "0b309ffaa5c472802cac7bd5cb30ab0ed6fab4426d8c412c0188e4762957ddba"
+  }
+]

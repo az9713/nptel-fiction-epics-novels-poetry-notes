@@ -1,0 +1,15 @@
+{
+  "scope": "Batch render checks, not audiovisual or independent semantic review",
+  "receipts": [
+    "module-01-browser-audit.json",
+    "module-02-browser-audit.json",
+    "module-03-browser-audit.json",
+    "module-04-final-render.json",
+    "module-05-final-render.json",
+    "modules-06-07-browser-audit.json",
+    "modules-08-12-browser-audit.json",
+    "modules-13-15-browser-audit.json",
+    "modules-16-18-browser-audit.json",
+    "final-index-browser-audit.json"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "page": "chapters\\13-science-fiction.html",
+    "words_including_solutions": 3674,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "60c4657094f60733c387a1ecc4a767c52b2bafb19fff94e3ab5323e02d0d205a",
+    "markdown_sha256": "fcd6293d5455442c713ec2bd981bb1424efe410c0eedc4fad129105f898281fe",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\13-science-fiction.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\13-science-fiction.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\13-science-fiction.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\14-cyborgs.html",
+    "words_including_solutions": 3356,
+    "exercises": 7,
+    "solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "b599a72f87eb329a631f31882ae9a7c7cfacc04a8a6500e7bbcbdccd028a89b4",
+    "markdown_sha256": "65c6fcb16ad3d17aa8cdb59ffad0bbe3d279ae5ef24351539d408183849b42b6",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\14-cyborgs.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\14-cyborgs.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\14-cyborgs.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters\\15-science-fiction-ethics.html",
+    "words_including_solutions": 4494,
+    "exercises": 8,
+    "solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "7aecde3d97c8fd549d7be84f43338a176ea8eba374ed463f74547411ac5b24ef",
+    "markdown_sha256": "95231c3ab040e732c3c806272d32a3c3807d38b0a05abe3a39e6701749fb38fb",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters\\15-science-fiction-ethics.html: 14 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters\\15-science-fiction-ethics.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters\\15-science-fiction-ethics.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  }
+]

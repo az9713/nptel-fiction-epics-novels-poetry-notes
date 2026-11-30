@@ -1,0 +1,74 @@
+[
+  {
+    "page": "chapters/16-magical-realism.html",
+    "words_including_solutions": 3030,
+    "exercise_containers": 6,
+    "worked_solutions": 6,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "8acb9d0ce594a11128ed2fcdddf29425afe5db5e3c5fb40bc7267f97fb1f1a69",
+    "markdown_sha256": "527539aa303f6088d25e07896a39f56060dbb80cc800ed6b626204ca36b0760a",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/16-magical-realism.html: 11 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/16-magical-realism.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/16-magical-realism.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/17-magical-histories.html",
+    "words_including_solutions": 4613,
+    "exercise_containers": 8,
+    "worked_solutions": 8,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "bd533b442e202fdbd44c20281233dd96884ca3a31a91843fd31eae77509021e6",
+    "markdown_sha256": "4e483b12e523552c0523b3deab3ea2ed7aef80e855cf70a08ca12082e11dbafd",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/17-magical-histories.html: 15 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/17-magical-histories.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/17-magical-histories.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  },
+  {
+    "page": "chapters/18-future-fiction.html",
+    "words_including_solutions": 3709,
+    "exercise_containers": 7,
+    "worked_solutions": 7,
+    "nested_anchors": 0,
+    "missing_md_links": [],
+    "html_sha256": "61ae3907cef03ba06c9ff6292489f530addb38fffe32f7664dfbf8397b02f721",
+    "markdown_sha256": "62e9e0a52e93d2671549178ec2052f7b5b04ccee31b173a4cd26f025f32ba0d0",
+    "checks": {
+      "check_links.py": {
+        "returncode": 0,
+        "output": "[check_links] chapters/18-future-fiction.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+      },
+      "check_prose.py": {
+        "returncode": 0,
+        "output": "[check_prose] chapters/18-future-fiction.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+      },
+      "checktex.py": {
+        "returncode": 0,
+        "output": "[checktex] chapters/18-future-fiction.html: 0 math segment(s), 0 issue(s)\n"
+      }
+    }
+  }
+]

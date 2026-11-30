@@ -1,0 +1,28 @@
+# Private evidence: captions, transcripts, playlist dumps, third-party texts.
+# Only the authored module source maps under sources/ are public.
+sources/*
+!sources/module-[0-9][0-9]-map.md
+# Working notes and screenshots.
+HANDOFF.md
+README.txt
+qa/*.png
+validation/screenshots/
+# Acquisition scripts for third-party texts (they hold download URLs).
+scripts/research_module*.py
+# Never publish recordings, captions or document copies.
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.vtt
+*.srt
+*.json3
+*.info.json
+*.pdf
+*.epub
+*.xhtml
+__pycache__/
+*.pyc
+*.log
+.venv/

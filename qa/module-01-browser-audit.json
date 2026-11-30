@@ -1,0 +1,57 @@
+{
+  "scope": "Offline rendering and mechanical layout checks, not semantic review",
+  "records": [
+    {
+      "title": "Fiction: Epics, Novels and Poetry \u2014 lecture notes",
+      "width": 1280,
+      "documentWidth": 1280,
+      "mathErrors": 0,
+      "mathContainers": 0,
+      "brokenImages": 0,
+      "textWords": 357,
+      "page": "fiction_epics_novels_poetry/index.html",
+      "pageErrors": [],
+      "remoteRequestsBlocked": [],
+      "horizontalOverflow": false
+    },
+    {
+      "title": "Fiction: Epics, Novels and Poetry \u2014 lecture notes",
+      "width": 390,
+      "documentWidth": 390,
+      "mathErrors": 0,
+      "mathContainers": 0,
+      "brokenImages": 0,
+      "textWords": 357,
+      "page": "fiction_epics_novels_poetry/index.html",
+      "pageErrors": [],
+      "remoteRequestsBlocked": [],
+      "horizontalOverflow": false
+    },
+    {
+      "title": "1. Genre: convention, action and change",
+      "width": 1280,
+      "documentWidth": 1280,
+      "mathErrors": 0,
+      "mathContainers": 0,
+      "brokenImages": 0,
+      "textWords": 4392,
+      "page": "fiction_epics_novels_poetry/chapters/01-genre.html",
+      "pageErrors": [],
+      "remoteRequestsBlocked": [],
+      "horizontalOverflow": false
+    },
+    {
+      "title": "1. Genre: convention, action and change",
+      "width": 390,
+      "documentWidth": 390,
+      "mathErrors": 0,
+      "mathContainers": 0,
+      "brokenImages": 0,
+      "textWords": 4392,
+      "page": "fiction_epics_novels_poetry/chapters/01-genre.html",
+      "pageErrors": [],
+      "remoteRequestsBlocked": [],
+      "horizontalOverflow": false
+    }
+  ]
+}

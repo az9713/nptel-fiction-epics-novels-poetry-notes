@@ -1,0 +1,77 @@
+{
+  "scope": "Mechanical offline reader checks; no semantic guarantee",
+  "records": [
+    {
+      "words": 4139,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/12-story-novel-comparison.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 4139,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/12-story-novel-comparison.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 2692,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 6,
+      "page": "chapters/16-magical-realism.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 2692,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 6,
+      "page": "chapters/16-magical-realism.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3330,
+      "documentWidth": 1280,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/18-future-fiction.html",
+      "width": 1280,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "words": 3330,
+      "documentWidth": 390,
+      "duplicates": [],
+      "brokenImages": 0,
+      "details": 7,
+      "page": "chapters/18-future-fiction.html",
+      "width": 390,
+      "pageErrors": [],
+      "remoteRequests": [],
+      "overflow": false
+    }
+  ]
+}
